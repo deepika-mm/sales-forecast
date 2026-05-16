@@ -1,0 +1,30 @@
+{
+  "lr": {
+    "r2": 0.9953,
+    "rmse": 602.46,
+    "mae": 451.9
+  },
+  "rf": {
+    "r2": 0.9944,
+    "rmse": 660.58,
+    "mae": 588.0
+  },
+  "cv": {
+    "mean": 0.994,
+    "std": 0.0024
+  },
+  "oob": 0.9939,
+  "importances": {
+    "store_nbr": 0.2932,
+    "transactions": 0.3471,
+    "onpromotion": 0.3401,
+    "month": 0.0196
+  },
+  "n_samples": 50,
+  "features": [
+    "store_nbr",
+    "transactions",
+    "onpromotion",
+    "month"
+  ]
+}
