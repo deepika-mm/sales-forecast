@@ -36,7 +36,7 @@ python test.py
 
 ### 4. Launch the app
 ```bash
-streamlit run app.py
+python -m streamlit run app
 ```
 Opens at: http://localhost:8501
 
